@@ -1,0 +1,1397 @@
+  .page {
+    background: radial-gradient(circle at top, #111a3a, #070b17);
+    color: #ffffff;
+    min-height: 100vh;
+  }
+
+  /* ================= NAVBAR ================= */
+  .navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 16px 28px;
+    background: rgba(10, 15, 40, 0.85);
+    backdrop-filter: blur(10px);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.05);
+  }
+
+  .logo {
+    font-weight: 700;
+    font-size: 20px;
+    letter-spacing: 0.5px;
+    color: #00e0ff;
+  }
+
+  .navbar nav a {
+    color: #aab0d6;
+    text-decoration: none;
+    margin-left: 20px;
+    font-size: 14px;
+    transition: color 0.2s ease;
+  }
+
+  .navbar nav a:hover,
+  .navbar nav a.active {
+    color: #00e0ff;
+  }
+
+  /* ================= HEADER ================= */
+  .pageHeader {
+    padding: 28px 32px 18px;
+  }
+
+  .pageHeader h1 {
+    font-size: 26px;
+    margin-bottom: 6px;
+  }
+
+  .pageHeader p {
+    font-size: 14px;
+    color: #aab0d6;
+    max-width: 720px;
+  }
+
+  /* ================= MAIN ================= */
+  .mainContainer {
+    display: grid;
+    grid-template-columns: 280px 1fr;
+    gap: 24px;
+    padding: 0 28px 32px;
+  }
+
+  /* ================= BANNER LIST ================= */
+  .bannerList {
+    background: #111831;
+    border-radius: 14px;
+    padding: 16px;
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    height: fit-content;
+  }
+
+  .bannerList h3 {
+    font-size: 14px;
+    color: #aab0d6;
+    margin-bottom: 8px;
+  }
+
+  .bannerItem {
+    position: relative;
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+
+    border-radius: 10px;
+    padding: 12px;
+    cursor: pointer;
+    overflow: hidden;
+  }
+
+  /* overlay biar teks kebaca */
+  .bannerItem::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      to right,
+      rgba(0, 0, 0, 0.75),
+      rgba(0, 0, 0, 0.25)
+    );
+    z-index: 0;
+  }
+
+  /* pastikan isi di atas overlay */
+  .bannerItem > * {
+    position: relative;
+    z-index: 1;
+  }
+
+  .bannerItem.active {
+    outline: 2px solid #ffd36a;
+  }
+
+
+  .active {
+    border-color: #00e0ff;
+    background: linear-gradient(135deg, #1c2a5a, #0e1635);
+  }
+
+  .bannerItem h4 {
+    font-size: 15px;
+    margin-bottom: 4px;
+  }
+
+  .bannerItem span {
+    font-size: 12px;
+    color: #aab0d6;
+  }
+
+  /* ================= GACHA PANEL ================= */
+  .gachaPanel {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+
+  /* ================= BANNER INFO ================= */
+  .bannerInfo {
+    position: relative;
+    background: #111831;
+    border-radius: 14px;
+    padding: 20px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 16px;
+
+    background-size: cover;
+    background-position: center;
+    overflow: hidden;
+  }
+
+  /* overlay agar teks tetap terbaca */
+  .bannerInfo::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(
+      to right,
+      rgba(0, 0, 0, 0.75),
+      rgba(0, 0, 0, 0.25)
+    );
+    z-index: 0;
+  }
+
+  /* pastikan isi di atas overlay */
+  .bannerInfo > * {
+    position: relative;
+    z-index: 1;
+  }
+
+  .bannerInfoLeft h2 {
+    font-size: 20px;
+    margin-bottom: 4px;
+  }
+
+  .bannerInfoLeft p {
+    font-size: 13px;
+    color: #aab0d6;
+  }
+
+  .bannerInfoRight {
+    text-align: right;
+    font-size: 13px;
+    color: #aab0d6;
+  }
+
+  /* ===== RATE UP STATUS ===== */
+  .winRateUp {
+    border: 2px solid #2eff5d;
+    box-shadow: 0 0 12px rgba(46, 255, 93, 0.6);
+  }
+
+  .loseRateOff {
+    border: 2px solid #ff3b3b;
+    box-shadow: 0 0 12px rgba(255, 59, 59, 0.6);
+  }
+
+  .winText {
+    color: #2eff5d;
+    font-weight: 600;
+  }
+
+  .loseText {
+    color: #ff3b3b;
+    font-weight: 600;
+  }
+
+  /* ================= RESET BANNER BUTTON ================= */
+  .bannerHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 8px;
+  }
+
+  .resetBannerButton {
+    background: rgba(255, 59, 59, 0.15);
+    border: 1px solid rgba(255, 59, 59, 0.4);
+    color: #ff3b3b;
+    font-size: 11px;
+    font-weight: 600;
+    padding: 4px 8px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .resetBannerButton:hover {
+    background: rgba(255, 59, 59, 0.25);
+    box-shadow: 0 0 8px rgba(255, 59, 59, 0.5);
+    transform: scale(1.05);
+  }
+
+  .resetBannerButton:active {
+    transform: scale(0.95);
+  }
+
+  /* ===== RESULT CARD IMAGE ===== */
+
+  .cardRarity {
+    position: absolute;
+    top: 6px;
+    left: 6px;
+    font-weight: 800;
+    font-size: 20px;
+    color: #ffffff;
+    text-shadow: 0 0 6px rgba(0, 0, 0, 0.8);
+  }
+
+  .cardName {
+    position: relative;
+    z-index: 2;
+    font-size: 12px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 8px;
+    text-align: center;
+  }
+
+
+  .cardImageWrapper {
+    width: 100%;
+    height: 120px;
+    overflow: hidden;
+    border-radius: 8px;
+    background: #0f1222;
+  }
+
+  .cardImage {
+    width: 100%;
+    height: 100%;
+    object-fit: cover; /* ← KUNCI */
+    user-select: none;
+  }
+
+  /* ===== BADGES ===== */
+
+  .rarityBadge {
+    position: absolute;
+    top: 6px;
+    left: 6px; /* ← pindah ke kiri */
+    font-size: 12px;
+    font-weight: 800;
+    padding: 2px 6px;
+    border-radius: 6px;
+    background: rgba(0, 0, 0, 0.6);
+    color: #fff;
+    backdrop-filter: blur(2px);
+  }
+
+
+  .featuredBadge {
+    position: absolute;
+    bottom: 32px;
+    left: 6px;
+    font-size: 11px;
+    padding: 2px 6px;
+    border-radius: 6px;
+    background: gold;
+    color: #000;
+    font-weight: 700;
+  }
+
+  .cardName {
+    position: relative;
+    z-index: 2;
+    font-size: 17px;
+    font-weight: 700;
+    color: #fff;
+    margin-bottom: 8px;
+    text-align: center;
+  }
+
+
+  /* ================= MINI CHART FIXED ================= */
+
+  .miniChartBars {
+    display: flex;
+    align-items: flex-end;
+    gap: 12px;
+    height: 146px;
+    overflow-x: auto;
+    padding-bottom: 6px;
+  }
+
+  .miniChartItem {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    min-width: 26px;
+    gap: 4px;
+  }
+
+  .miniChartCount {
+    font-size: 10px;
+    font-weight: 700;
+    color: #ffffff;
+    opacity: 0.85;
+  }
+
+  .miniChartBar {
+    width: 10px;
+    border-radius: 6px 6px 2px 2px;
+    transition: height 0.3s ease;
+  }
+
+  .miniChartLabel {
+    font-size: 10px;
+    color: #aab0d6;
+    white-space: nowrap;
+  }
+
+
+  .bar6 {
+    background: linear-gradient(180deg, #f6c453, #ffde8a);
+  }
+
+  .bar5 {
+    background: linear-gradient(180deg, #b389ff, #d2b8ff);
+  }
+
+  .bar4 {
+    background: linear-gradient(180deg, #5fa8ff, #8fc4ff);
+  }
+
+
+  /* ================= CONTROL + RESULT ================= */
+  .controlResult {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    gap: 20px;
+  }
+
+  .controlPanel {
+    background: #111831;
+    border-radius: 14px;
+    padding: 18px;
+    display: flex;
+    flex-direction: column;
+    gap: 14px;
+  }
+
+  .controlPanel h3 {
+    font-size: 16px;
+    margin-bottom: 4px;
+  }
+
+  .currencyBox {
+    background: #1a2245;
+    border-radius: 10px;
+    padding: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    font-size: 14px;
+  }
+
+  .drawButtons {
+    display: flex;
+    gap: 12px;
+  }
+
+  .drawButtons button {
+    flex: 1;
+    padding: 12px 0;
+    border-radius: 10px;
+    border: none;
+    font-weight: 600;
+    font-size: 14px;
+    cursor: pointer;
+    transition: all 0.2s ease;
+  }
+
+  .draw1x {
+    background: #2a3a7a;
+    color: #fff;
+  }
+
+  .draw1x:hover {
+    background: #3446a3;
+  }
+
+  .draw10x {
+    background: linear-gradient(135deg, #00c6ff, #0072ff);
+    color: #fff;
+    box-shadow: 0 0 12px rgba(0, 198, 255, 0.4);
+  }
+
+  .draw10x:hover {
+    transform: translateY(-1px);
+    box-shadow: 0 0 18px rgba(0, 198, 255, 0.6);
+  }
+
+  /* ================= CARD FLASH ANIMATION ================= */
+
+  @keyframes cardFlashReveal {
+    0% {
+      transform: scale(0.9);
+      filter: brightness(0.6);
+    }
+
+    40% {
+      transform: scale(1.02);
+      filter: brightness(1.8);
+    }
+
+    100% {
+      transform: scale(1);
+      filter: brightness(1);
+    }
+  }
+
+  /* overlay kilat dari tengah */
+  .resultCard::before {
+    content: "";
+    position: absolute;
+    inset: 0;
+    background: radial-gradient(
+      circle at center,
+      rgba(255, 255, 255, 0.6),
+      rgba(255, 255, 255, 0.15),
+      transparent 70%
+    );
+    opacity: 0;
+    pointer-events: none;
+  }
+
+  /* aktif saat muncul */
+  .flashReveal {
+    animation: cardFlashReveal 0.35s ease-out;
+  }
+
+  .flashReveal::before {
+    animation: flashOverlay 0.35s ease-out;
+  }
+
+  @keyframes flashOverlay {
+    0% {
+      opacity: 0;
+    }
+    40% {
+      opacity: 1;
+    }
+    100% {
+      opacity: 0;
+    }
+  }
+
+  /* ===== BLINK NORMAL (4★ & 5★) ===== */
+  @keyframes cardBlink {
+    0% { opacity: 1; }
+    50% { opacity: 0; }
+    100% { opacity: 1; }
+  }
+
+  .blink {
+    animation-name: cardBlink;
+    animation-timing-function: ease-in-out;
+    animation-iteration-count: var(--blink-count);
+    animation-duration: 0.1s;
+  }
+
+  /* ===== ANIMASI KHUSUS 6★ (TANPA KILATAN) ===== */
+  @keyframes sixStarBlink {
+    0% {
+      opacity: 1;
+      transform: scale(0.9);
+    }
+    30% {
+      opacity: 0;
+      transform: scale(0.9);
+    }
+    45% {
+      opacity: 1;
+      transform: scale(1.08);
+    }
+    65% {
+      transform: scale(1);
+    }
+    100% {
+      opacity: 1;
+      transform: scale(1);
+    }
+  }
+
+  .sixStarBlink {
+    position: relative;
+    overflow: hidden;
+    animation: sixStarBlink 0.2s ease-out;
+    animation-iteration-count: var(--blink-count);
+  }
+
+
+
+
+  /* ================= RESULT PANEL ================= */
+  .resultPanel {
+    flex: 1;
+    background: #111831;
+    padding: 16px;
+    border-radius: 12px;
+  }
+
+  .resultPanel h3 {
+    font-size: 16px;
+    margin-bottom: 12px;
+  }
+
+  .resultGrid {
+    display: flex;
+    flex-direction: row;
+    gap: 6px;
+
+    overflow-x: auto;
+    overflow-y: hidden;
+    padding-bottom: 6px;
+
+    scroll-snap-type: x mandatory;
+  }
+
+  .resultCard {
+    position: relative;
+    width: 105px;
+    height: 220px;
+    border-radius: 10px;
+    overflow: hidden;
+    display: flex;
+    align-items: flex-end;
+    justify-content: center;
+  }
+
+
+  /* ⭐⭐⭐⭐⭐⭐ B6 — Gold Neon (agak orange) */
+  .r6 {
+    background: linear-gradient(
+      180deg,
+      #ffdf6e 0%,
+      #ffb300 45%,
+      #c97b00 100%
+    );
+  }
+
+  /* ===== GLASS SHINE EFFECT KHUSUS B6 ===== */
+  /* ===== GLASS SHINE EFFECT KHUSUS B6 (BLUR EDGE) ===== */
+  .r6::after {
+    content: "";
+    position: absolute;
+    inset: -50%;
+    background: linear-gradient(
+      120deg,
+      transparent 20%,
+      rgba(255, 255, 255, 0.2) 35%,
+      rgba(255, 255, 255, 0.7) 50%,
+      rgba(255, 255, 255, 0.2) 65%,
+      transparent 80%
+    );
+    transform: translateX(-140%) rotate(8deg);
+    opacity: 0.8;
+    pointer-events: none;
+    filter: blur(8px);
+    animation: glassShineSweep 2.2s ease-in-out infinite;
+  }
+
+  @keyframes glassShineSweep {
+    0% {
+      transform: translateX(-150%) rotate(8deg);
+      opacity: 0;
+    }
+    30% {
+      opacity: 0.5;
+    }
+    50% {
+      opacity: 0.9;
+    }
+    70% {
+      opacity: 0.5;
+    }
+    100% {
+      transform: translateX(150%) rotate(8deg);
+      opacity: 0;
+    }
+  }
+
+
+
+  /* ⭐⭐⭐⭐⭐ B5 — Kuning Neon Muda */
+  .r5 {
+    background: linear-gradient(
+      180deg,
+      #fff79a 0%,
+      #ffe44d 45%,
+      #c9a800 100%
+    );
+  }
+
+  /* ⭐⭐⭐⭐ B4 — Biru Neon Cerah */
+  .r4 {
+    background: linear-gradient(
+      180deg,
+      #7ffcff 0%,
+      #2bdcff 45%,
+      #0076c9 100%
+    );
+  }
+
+  .rarity {
+    font-weight: bold;
+    margin-bottom: 4px;
+  }
+
+  .featured {
+    margin-top: 4px;
+    font-size: 11px;
+    color: gold;
+  }
+
+  .cardArt {
+    position: absolute;
+    top: 0;
+    width: 100%;
+    height: 65%;
+    overflow: hidden;
+    z-index: 0;
+  }
+
+  .cardGlow {
+    z-index: 1; /* ✨ glow */
+  }
+
+  .cardSilhouette {
+    z-index: 2; /* siluet */
+  }
+
+
+  .cardCharacter {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+  }
+
+  .cardSilhouette {
+    position: absolute;
+    bottom: 0;
+    width: 100%;
+    height: 45%;
+    background: linear-gradient(
+      180deg,
+      rgba(0, 0, 0, 0) 0%,
+      rgba(0, 0, 0, 0.85) 90%
+    );
+  }
+
+  .cardSilhouette {
+    position: absolute;
+    bottom: -10px;
+    width: 100%;
+    height: 80%;
+    opacity: 0.95;
+    background-position: center bottom;
+    background-repeat: no-repeat;
+    background-size: contain;
+    z-index: 2;
+  }
+
+  /* Default / B4 */
+  .silhouetteB4 {
+    background-image: url("/siluet_b4.png");
+  }
+
+  /* B5 */
+  .silhouetteB5 {
+    background-image: url("/siluet_b5.png");
+  }
+
+  /* B6 */
+  .silhouetteB6 {
+    background-image: url("/siluet.png");
+  }
+
+  .drawButtons button:disabled {
+  opacity: 0.6;
+  pointer-events: none;
+  filter: grayscale(0.3);
+}
+
+
+  .luckBox {
+    padding: 16px;
+    border-radius: 10px;
+    background: rgba(255, 255, 255, 0.06);
+    font-size: 13px;
+    color: #dfe3ff;
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+  }
+
+  .luckBox strong {
+    font-size: 15px;
+  }
+
+  .luckSidePanel {
+    display: flex;
+    align-items: center;
+    gap: 14px;
+    margin-top: 14px;
+  }
+
+  .luckCircle {
+    width: 120px;
+    height: 120px;
+  }
+
+  .luckCircleProgress {
+    transition: stroke-dashoffset 0.8s ease-out;
+    filter: drop-shadow(0 0 6px rgba(124, 140, 255, 0.8));
+  }
+
+  .luckInfo {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+  }
+
+  .luckRank {
+    font-size: 28px;
+    font-weight: 900;
+    color: #ffd700;
+    text-shadow: 0 0 8px rgba(255, 215, 0, 0.7);
+  }
+
+  .luckLabel {
+    font-size: 12px;
+    opacity: 0.8;
+    margin-bottom: 4px;
+  }
+
+  .luckAiMessage {
+    margin-top: 12px;
+    padding: 10px 12px;
+    border-radius: 10px;
+    background: linear-gradient(135deg, #1e234a, #2a3168);
+    color: #dbe0ff;
+    font-size: 13px;
+    line-height: 1.5;
+    box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.06),
+      0 4px 12px rgba(0, 0, 0, 0.25);
+  }
+
+
+
+  /* ================= CARD GLOW NEON ================= */
+
+  .cardGlow {
+    position: absolute;
+    top: 65%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 300%;
+    height: 23%;
+    opacity: 1;
+    z-index: 1;
+    pointer-events: none;
+  }
+
+  /* ⭐⭐⭐⭐ B4 — Biru Neon */
+  .glow4 {
+    background: linear-gradient(
+      to right,
+      rgba(90, 200, 255, 0.8) 15%,
+      rgb(0, 180, 255) 50%,
+      rgba(0, 120, 255, 0.8) 85%,
+      rgba(0, 120, 255, 0) 100%
+    );
+    filter: blur(14px) brightness(1.25) saturate(1.3);
+  }
+
+  /* ⭐⭐⭐⭐⭐ B5 — Kuning Neon */
+  .glow5 {
+    background: linear-gradient(
+      to right,
+      rgba(255, 255, 120, 0.8) 15%,
+      rgb(255, 230, 0) 50%,
+      rgba(255, 200, 0, 0.8) 85%,
+      rgba(255, 200, 0, 0) 100%
+    );
+    filter: blur(15px) brightness(1.35) saturate(1.4);
+  }
+
+  /* ⭐⭐⭐⭐⭐⭐ B6 — Gold Orange */
+  .glow6 {
+    background: linear-gradient(
+      to right,
+      rgba(255, 64, 6, 0.9) 15%,
+      rgb(253, 103, 16) 50%,
+      rgba(255, 63, 15, 0.9) 85%,
+      rgba(255, 140, 60, 0) 100%
+    );
+    filter: blur(16px) brightness(1.4) saturate(1.5);
+  }
+
+
+  /* ================= TIER BADGE ================= */
+  .tierBadge {
+    position: absolute;
+    top: -6px;
+    right: -6px;
+    padding: 4px 8px;
+    border-radius: 999px;
+    font-size: 10px;
+    font-weight: 700;
+    color: #000;
+    background: #aaa;
+    box-shadow: 0 0 8px rgba(0, 0, 0, 0.6);
+  }
+
+  .t0 {
+    background: linear-gradient(135deg, #ff4d4d, #ff0000);
+    color: #fff;
+  }
+
+  .t1 {
+    background: linear-gradient(135deg, #ffd700, #ffb300);
+    color: #000;
+  }
+
+  /* ================= PITY + HISTORY ================= */
+  .pityHistory {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+
+  .pityPanel,
+  .historyPanel,
+  .calculatorPanel {
+    background: #111831;
+    border-radius: 14px;
+    padding: 18px;
+  }
+
+  .pityPanel h3,
+  .historyPanel h3,
+  .calculatorPanel h3 {
+    font-size: 16px;
+    margin-bottom: 12px;
+  }
+
+  .pityItem {
+    margin-bottom: 10px;
+  }
+
+  .pityItem span {
+    font-size: 13px;
+    color: #aab0d6;
+    display: block;
+    margin-bottom: 4px;
+  }
+
+  .progressBar {
+    width: 100%;
+    height: 10px;
+    background: #1e2752;
+    border-radius: 6px;
+    overflow: hidden;
+  }
+
+  .progressFill {
+    height: 100%;
+    background: linear-gradient(90deg, #00c6ff, #0072ff);
+  }
+
+  .pityStatus {
+    margin-top: 8px;
+    font-size: 13px;
+    color: #aab0d6;
+  }
+
+  .pityStatus strong {
+    color: #00e0ff;
+  }
+
+  /* ================= HISTORY LIST ================= */
+  .historyList {
+    max-height: 200px;
+    overflow-y: auto;
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .historyItem {
+    background: #1a2245;
+    border-radius: 8px;
+    padding: 8px 10px;
+    font-size: 12px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+  }
+
+  .rarity6 {
+    color: #f6c453;
+  }
+
+  .rarity5 {
+    color: #b389ff;
+  }
+
+  .rarity4 {
+    color: #5fa8ff;
+  }
+
+  /* ================= SIX STAR HISTORY ================= */
+  .sixStarHistoryPanel {
+    background: #111831;
+    padding: 10px;
+    padding-left: 18px;
+    border-radius: 14px;
+  }
+
+  .sixStarHistoryPanel h3 {
+    font-size: 16px;
+    margin-bottom: 12px;
+  }
+
+  .sixStarScroll {
+    width: auto;
+    display: flex;
+    flex-wrap: wrap; /* Bungkus ke bawah */
+    gap: 14px;
+    overflow: hidden; /* Hilangkan scroll horizontal */
+  }
+
+  .sixStarCardWrapper {
+    width: 70px;
+    text-align: center;
+    flex-shrink: 0;
+  }
+
+  .sixStarCircle {
+    position: relative;
+    width: 64px;
+    height: 64px;
+    border-radius: 50%;
+    overflow: visible;
+
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+  }
+
+  .sixStarImageMask {
+    position: absolute;
+    inset: 0;
+    border-radius: 50%;
+    overflow: hidden; /* khusus image */
+    z-index: 1;
+  }
+
+
+
+  /* BACKGROUND IMAGE */
+  .sixStarBg {
+    position: absolute;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+
+    opacity: 0.55;              /* lebih jelas */
+    filter: blur(0.3px)         /* hampir tak terlihat */
+            brightness(0.9)
+            contrast(1.05);
+
+    z-index: 1;
+  }
+
+
+  /* TEXT DI ATAS GAMBAR */
+  .pityBadge,
+  .starIcon,
+  .floatingTier {
+    position: relative;
+    z-index: 2;
+  }
+
+
+  .pityBadge {
+    font-size: 18px;
+    line-height: 1;
+  }
+
+  .starIcon {
+    font-size: 10px;
+    opacity: 0.8;
+  }
+
+  .floatingTier {
+    position: absolute;
+    bottom: -6px;
+    right: -6px;
+    padding: 3px 6px;
+    border-radius: 999px;
+    font-size: 9px;
+    font-weight: 700;
+    box-shadow: 0 0 6px rgba(0, 0, 0, 0.5);
+  }
+
+  .sixStarName {
+    margin-top: 6px;
+    font-size: 11px;
+    font-weight: 500;
+    text-align: center;
+    line-height: 1.2;
+    word-break: break-word;
+  }
+
+  /* ================= FOOTER ================= */
+  .footer {
+    text-align: center;
+    padding: 20px 0 30px;
+    font-size: 12px;
+    color: #aab0d6;
+  }
+
+  /* ================= RESPONSIVE ================= */
+  @media (max-width: 1024px) {
+    .mainContainer {
+      grid-template-columns: 1fr;
+    }
+
+    .controlResult {
+      grid-template-columns: 1fr;
+    }
+
+    .pityHistory {
+      grid-template-columns: 1fr;
+    }
+  }
+
+  /* ================= SEO SECTION ================= */
+.seoSection {
+  max-width: 90%;
+  margin: 60px auto 40px;
+  padding: 24px 28px;
+  background: rgba(255, 255, 255, 0.04);
+  border-radius: 14px;
+  box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.06);
+}
+
+.seoSection h1 {
+  font-size: 24px;
+  margin-bottom: 12px;
+}
+
+.seoSection h2 {
+  font-size: 18px;
+  margin-top: 24px;
+  margin-bottom: 8px;
+  color: #00e0ff;
+}
+
+.seoSection p {
+  font-size: 14px;
+  line-height: 1.7;
+  color: #d6dcff;
+  margin-bottom: 10px;
+}
+
+.seoSection ul {
+  padding-left: 18px;
+  margin-top: 8px;
+}
+
+.seoSection li {
+  font-size: 14px;
+  color: #cfd5ff;
+  margin-bottom: 6px;
+}
+
+
+/* =========================================================
+   🔥 MOBILE REWORK — HEADER & ALL FOLLOW DRAW RESULT
+   Desktop TIDAK DIUBAH
+========================================================= */
+@media (max-width: 768px) {
+
+  /* ================= SIX STAR HISTORY (RESPONSIVE FIX) ================= */
+
+.sixStarHistoryPanel {
+  max-width: 100%;
+  height: auto;
+  overflow: hidden;
+}
+
+/* DESKTOP & DEFAULT */
+.sixStarScroll {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(72px, 1fr));
+  gap: 14px;
+  width: 100%;
+  height: auto;
+}
+
+/* wrapper item */
+.sixStarCardWrapper {
+  width: 100%;
+  max-width: 80px;
+  margin: 0 auto;
+  text-align: center;
+}
+
+  /* ===== PAGE ROOT ===== */
+  .page {
+    overflow-x: hidden;
+  }
+
+  /* ===== NAVBAR (COMPACT) ===== */
+  .navbar {
+    padding: 12px 14px;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 6px;
+  }
+
+  .logo {
+    font-size: 18px;
+  }
+
+  .navbar nav {
+    width: 100%;
+    display: flex;
+    justify-content: space-around;
+    margin-top: 4px;
+  }
+
+  .navbar nav a {
+    font-size: 12px;
+    margin: 0;
+  }
+
+  /* ===== HEADER FOLLOW RESULT WIDTH ===== */
+  .pageHeader {
+    padding: 14px;
+    max-width: 100%;
+  }
+
+  .pageHeader h1 {
+    font-size: 18px;
+    line-height: 1.3;
+  }
+
+  .pageHeader p {
+    font-size: 12px;
+    line-height: 1.4;
+  }
+
+  /* ===== MAIN LAYOUT: SINGLE COLUMN ===== */
+  .mainContainer {
+    display: flex;
+    flex-direction: column;
+    padding: 0 12px 20px;
+    gap: 14px;
+  }
+
+  /* ===== BANNER LIST → COMPACT HORIZONTAL ===== */
+  .bannerList {
+    flex-direction: row;
+    padding: 10px;
+    gap: 8px;
+    overflow-x: auto;
+    border-radius: 10px;
+  }
+
+  .bannerItem {
+    min-width: 210px;
+    padding: 10px;
+  }
+
+  .bannerItem h4 {
+    font-size: 13px;
+  }
+
+  .bannerItem span {
+    font-size: 11px;
+  }
+
+  /* ===== BANNER INFO (STACKED) ===== */
+  .bannerInfo {
+    flex-direction: column;
+    align-items: flex-start;
+    padding: 14px;
+    gap: 6px;
+  }
+
+  .bannerInfoLeft h2 {
+    font-size: 16px;
+  }
+
+  .bannerInfoLeft p {
+    font-size: 12px;
+  }
+
+  .bannerInfoRight {
+    font-size: 11px;
+    text-align: left;
+  }
+
+  /* ===== CONTROL + RESULT: STACK ===== */
+  .controlResult {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .controlPanel {
+    padding: 14px;
+    gap: 10px;
+  }
+
+  .controlPanel h3 {
+    font-size: 14px;
+  }
+
+  .currencyBox {
+    font-size: 12px;
+    padding: 10px;
+  }
+
+  /* ===== DRAW BUTTONS FULL WIDTH ===== */
+  .drawButtons {
+    flex-direction: column;
+    gap: 8px;
+  }
+
+  .drawButtons button {
+    width: 100%;
+    padding: 14px 0;
+    font-size: 14px;
+  }
+
+  /* =================================================
+     ⭐ DRAW RESULT = ANCHOR WIDTH (JANGAN DIUBAH)
+  ================================================= */
+  .resultPanel {
+    padding: 12px;
+    border-radius: 10px;
+  }
+
+  .resultPanel h3 {
+    font-size: 14px;
+    margin-bottom: 8px;
+  }
+
+  /* BIARKAN resultGrid & resultCard PUNYA KAMU */
+  /* TIDAK diotak-atik lagi */
+
+  /* ===== PITY + HISTORY ===== */
+  .pityHistory {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+
+  .pityPanel,
+  .historyPanel,
+  .calculatorPanel {
+    padding: 14px;
+  }
+
+  /* ===== SIX STAR HISTORY ===== */
+  .sixStarHistoryPanel {
+    padding: 14px;
+  }
+
+  .sixStarScroll {
+    gap: 10px;
+  }
+
+  /* ===== SEO SECTION ===== */
+  .seoSection {
+    padding: 16px;
+    margin: 30px auto 20px;
+  }
+
+  .seoSection h1 {
+    font-size: 18px;
+  }
+
+  .seoSection h2 {
+    font-size: 15px;
+  }
+
+  .seoSection p,
+  .seoSection li {
+    font-size: 12px;
+  }
+
+  /* ===== FOOTER ===== */
+  .footer {
+    font-size: 11px;
+    padding-bottom: 24px;
+  }
+}
+
+/* ================= DRAW RESULT — 2 x 5 FIX ================= */
+@media (max-width: 768px) {
+  
+  .bannerList h3 {
+    display: none;
+  }
+
+  .bannerItem h4,
+  .bannerItem span {
+    display: none;
+  }
+
+  .resultPanel {
+    padding: 12px;
+    overflow: hidden;
+  }
+
+  .resultPanel h3 {
+    font-size: 15px;
+    margin-bottom: 10px;
+  }
+
+  /* ===== WRAPPER UNTUK SCALE (KUNCI UTAMA) ===== */
+  .resultGridWrapper {
+    width: 100%;
+    overflow: hidden;
+    display: flex;
+    justify-content: center;
+  }
+
+  /* ===== GRID ASLI (JANGAN DIUBAH UKURAN CARD) ===== */
+  .resultGrid {
+    display: grid;
+    grid-template-columns: repeat(5, auto);
+    grid-template-rows: repeat(2, 190px);
+    gap: 1px;
+
+    /* SCALE biar muat di mobile */
+    transform: scale(0.99);
+    transform-origin: top center;
+  }
+
+  /* ===== CARD TETAP ASLI ===== */
+  .resultCard {
+    width: 70px;
+    height: 180px;
+    flex: none;
+  }
+}
