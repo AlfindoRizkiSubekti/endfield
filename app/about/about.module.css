@@ -1,0 +1,114 @@
+.page {
+  max-width: 900px;
+  margin: 60px auto;
+  padding: 24px;
+  color: #e6e8ff;
+  line-height: 1.7;
+}
+
+/* BACK BUTTON */
+.backButton {
+  display: inline-block;
+  margin-bottom: 20px;
+  color: #7aa2ff;
+  text-decoration: none;
+  font-size: 14px;
+}
+
+.backButton:hover {
+  text-decoration: underline;
+}
+
+/* IMAGE DIVIDER */
+.divider {
+  display: block;
+  width: 100%;
+  max-width: 900px;
+  height: auto;
+  margin: 12px auto 28px;
+  opacity: 0.9;
+  border-radius: 8px;
+}
+
+/* TYPOGRAPHY */
+.page h1 {
+  font-size: 32px;
+  margin-bottom: 20px;
+  color: #ffffff;
+}
+
+.page h2 {
+  font-size: 20px;
+  margin-top: 28px;
+  margin-bottom: 12px;
+  color: #aab0ff;
+}
+
+.page p {
+  font-size: 15px;
+  margin-bottom: 10px;
+}
+
+.page ul {
+  padding-left: 20px;
+  margin-top: 10px;
+}
+
+.page li {
+  margin-bottom: 8px;
+}
+
+.page a {
+  color: #7aa2ff;
+  text-decoration: none;
+}
+
+.page a:hover {
+  text-decoration: underline;
+}
+
+/* ================= MOBILE ================= */
+@media (max-width: 768px) {
+  .page {
+    margin: 40px auto;
+    padding: 16px;
+  }
+
+  .page h1 {
+    font-size: 24px;
+  }
+
+  .page h2 {
+    font-size: 18px;
+  }
+
+  .page p,
+  .page li {
+    font-size: 14px;
+  }
+
+  .divider {
+    margin: 10px auto 20px;
+    border-radius: 6px;
+  }
+}
+
+/* ================= EXTRA SMALL ================= */
+@media (max-width: 480px) {
+  .page h1 {
+    font-size: 22px;
+  }
+
+  .page h2 {
+    font-size: 16px;
+  }
+
+  .page p,
+  .page li {
+    font-size: 13px;
+  }
+
+  .backButton {
+    font-size: 13px;
+  }
+}

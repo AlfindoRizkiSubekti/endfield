@@ -1,0 +1,60 @@
+/* ================= DISCLAIMER ================= */
+.disclaimerSection {
+  margin-top: 48px;
+  padding: 28px 30px;
+  border-radius: 18px;
+
+  background: radial-gradient(
+    circle at top,
+    rgba(255, 255, 255, 0.08),
+    rgba(255, 255, 255, 0.02)
+  );
+
+  box-shadow:
+    inset 0 0 0 1px rgba(255, 255, 255, 0.08),
+    0 0 32px rgba(0, 224, 255, 0.12);
+
+  color: #dbe0ff;
+}
+
+.disclaimerSection h2 {
+  font-size: 20px;
+  margin-bottom: 14px;
+  color: #ffd36a;
+}
+
+.disclaimerSection p {
+  font-size: 14px;
+  line-height: 1.8;
+  color: #aab0d6;
+  margin-bottom: 12px;
+}
+
+.disclaimerSection strong {
+  color: #ffffff;
+}
+
+/* Optional highlighted notice */
+.disclaimerNotice {
+  margin-top: 18px;
+  padding: 14px 16px;
+  border-radius: 12px;
+
+  background: rgba(255, 211, 106, 0.12);
+  border-left: 4px solid #ffd36a;
+
+  font-size: 13px;
+  line-height: 1.6;
+  color: #ffd36a;
+}
+
+/* ================= RESPONSIVE ================= */
+@media (max-width: 768px) {
+  .disclaimerSection {
+    padding: 22px;
+  }
+
+  .disclaimerSection h2 {
+    font-size: 18px;
+  }
+}
